@@ -1,0 +1,24 @@
+{
+  "name": "ki-vaght-dare",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.14"
+  },
+  "scripts": {
+    "build": "tsc && node build.mjs",
+    "demo": "npm run build && node demo.ts",
+    "test": "npm run build && node --test tests/*.ts",
+    "smoke": "npm run build && node smoke.mjs",
+    "start": "node dist/main.js"
+  },
+  "devDependencies": {
+    "@fontsource/vazirmatn": "^5.3.1",
+    "@types/node": "^24.19.5",
+    "esbuild": "^0.28.2",
+    "playwright-core": "1.61",
+    "prettier": "^3.10.3",
+    "typescript": "5.9"
+  }
+}
